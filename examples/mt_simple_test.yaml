@@ -1,0 +1,91 @@
+# Máquina de Turing Simple para Testing
+# Lenguaje: L = {aⁿbⁿ | n ≥ 1} - Versión simple para pruebas
+
+mt:
+  states: [q0, q1, q2, q3, q4]
+  input_alphabet: [a, b]
+  tape_alphabet: [a, b, B, X, Y]
+  initial_state: q0
+  accept_states: [q4]
+  
+  transitions:
+    # q0: Marcar primera 'a' con 'X'
+    - state: q0
+      read: a
+      write: X
+      move: R
+      next: q1
+    
+    - state: q0
+      read: X
+      write: X
+      move: R
+      next: q0
+    
+    - state: q0
+      read: Y
+      write: Y
+      move: R
+      next: q3
+    
+    # q1: Buscar primera 'b' y marcarla con 'Y'
+    - state: q1
+      read: a
+      write: a
+      move: R
+      next: q1
+    
+    - state: q1
+      read: Y
+      write: Y
+      move: R
+      next: q1
+    
+    - state: q1
+      read: b
+      write: Y
+      move: L
+      next: q2
+    
+    # q2: Regresar al inicio
+    - state: q2
+      read: a
+      write: a
+      move: L
+      next: q2
+    
+    - state: q2
+      read: Y
+      write: Y
+      move: L
+      next: q2
+    
+    - state: q2
+      read: X
+      write: X
+      move: L
+      next: q2
+    
+    - state: q2
+      read: B
+      write: B
+      move: R
+      next: q0
+    
+    # q3: Verificar que solo haya Y's
+    - state: q3
+      read: Y
+      write: Y
+      move: R
+      next: q3
+    
+    - state: q3
+      read: B
+      write: B
+      move: R
+      next: q4
+  
+  inputs:
+    - "ab"
+    - "aabb"
+    - "aaabbb"

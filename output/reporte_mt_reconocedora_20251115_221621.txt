@@ -1,0 +1,467 @@
+======================================================================
+Simulación de Máquina de Turing (mt_reconocedora)
+Fecha y hora: 2025-11-15 22:16:21.242683
+======================================================================
+
+=== Entrada: 'aaabbb' ===
+ID 00: Estado: q0 | Cinta: [a] a  a  b  b  b 
+ID 01: Estado: q1 | Cinta:  X [a] a  b  b  b 
+ID 02: Estado: q1 | Cinta:  X  a [a] b  b  b 
+ID 03: Estado: q1 | Cinta:  X  a  a [b] b  b 
+ID 04: Estado: q2 | Cinta:  X  a [a] Y  b  b 
+ID 05: Estado: q2 | Cinta:  X [a] a  Y  b  b 
+ID 06: Estado: q2 | Cinta: [X] a  a  Y  b  b 
+ID 07: Estado: q2 | Cinta:  X  a  a  Y  b  b 
+ID 08: Estado: q0 | Cinta:  B [X] a  a  Y  b  b 
+ID 09: Estado: q0 | Cinta:  B  X [a] a  Y  b  b 
+ID 10: Estado: q1 | Cinta:  B  X  X [a] Y  b  b 
+ID 11: Estado: q1 | Cinta:  B  X  X  a [Y] b  b 
+ID 12: Estado: q1 | Cinta:  B  X  X  a  Y [b] b 
+ID 13: Estado: q2 | Cinta:  B  X  X  a [Y] Y  b 
+ID 14: Estado: q2 | Cinta:  B  X  X [a] Y  Y  b 
+ID 15: Estado: q2 | Cinta:  B  X [X] a  Y  Y  b 
+ID 16: Estado: q2 | Cinta:  B [X] X  a  Y  Y  b 
+ID 17: Estado: q2 | Cinta: [B] X  X  a  Y  Y  b 
+ID 18: Estado: q0 | Cinta:  B [X] X  a  Y  Y  b 
+ID 19: Estado: q0 | Cinta:  B  X [X] a  Y  Y  b 
+ID 20: Estado: q0 | Cinta:  B  X  X [a] Y  Y  b 
+ID 21: Estado: q1 | Cinta:  B  X  X  X [Y] Y  b 
+ID 22: Estado: q1 | Cinta:  B  X  X  X  Y [Y] b 
+ID 23: Estado: q1 | Cinta:  B  X  X  X  Y  Y [b]
+ID 24: Estado: q2 | Cinta:  B  X  X  X  Y [Y] Y 
+ID 25: Estado: q2 | Cinta:  B  X  X  X [Y] Y  Y 
+ID 26: Estado: q2 | Cinta:  B  X  X [X] Y  Y  Y 
+ID 27: Estado: q2 | Cinta:  B  X [X] X  Y  Y  Y 
+ID 28: Estado: q2 | Cinta:  B [X] X  X  Y  Y  Y 
+ID 29: Estado: q2 | Cinta: [B] X  X  X  Y  Y  Y 
+ID 30: Estado: q0 | Cinta:  B [X] X  X  Y  Y  Y 
+ID 31: Estado: q0 | Cinta:  B  X [X] X  Y  Y  Y 
+ID 32: Estado: q0 | Cinta:  B  X  X [X] Y  Y  Y 
+ID 33: Estado: q0 | Cinta:  B  X  X  X [Y] Y  Y 
+ID 34: Estado: q3 | Cinta:  B  X  X  X  Y [Y] Y 
+ID 35: Estado: q3 | Cinta:  B  X  X  X  Y  Y [Y]
+ID 36: Estado: q3 | Cinta:  B  X  X  X  Y  Y  Y 
+ID 37: Estado: q4 | Cinta:  B  X  X  X  Y  Y  Y  B 
+Resultado: ACEPTADA | Estado final: q4 | Pasos: 37
+
+=== Entrada: 'aaaabbbb' ===
+ID 00: Estado: q0 | Cinta: [a] a  a  a  b  b  b  b 
+ID 01: Estado: q1 | Cinta:  X [a] a  a  b  b  b  b 
+ID 02: Estado: q1 | Cinta:  X  a [a] a  b  b  b  b 
+ID 03: Estado: q1 | Cinta:  X  a  a [a] b  b  b  b 
+ID 04: Estado: q1 | Cinta:  X  a  a  a [b] b  b  b 
+ID 05: Estado: q2 | Cinta:  X  a  a [a] Y  b  b  b 
+ID 06: Estado: q2 | Cinta:  X  a [a] a  Y  b  b  b 
+ID 07: Estado: q2 | Cinta:  X [a] a  a  Y  b  b  b 
+ID 08: Estado: q2 | Cinta: [X] a  a  a  Y  b  b  b 
+ID 09: Estado: q2 | Cinta:  X  a  a  a  Y  b  b  b 
+ID 10: Estado: q0 | Cinta:  B [X] a  a  a  Y  b  b  b 
+ID 11: Estado: q0 | Cinta:  B  X [a] a  a  Y  b  b  b 
+ID 12: Estado: q1 | Cinta:  B  X  X [a] a  Y  b  b  b 
+ID 13: Estado: q1 | Cinta:  B  X  X  a [a] Y  b  b  b 
+ID 14: Estado: q1 | Cinta:  B  X  X  a  a [Y] b  b  b 
+ID 15: Estado: q1 | Cinta:  B  X  X  a  a  Y [b] b  b 
+ID 16: Estado: q2 | Cinta:  B  X  X  a  a [Y] Y  b  b 
+ID 17: Estado: q2 | Cinta:  B  X  X  a [a] Y  Y  b  b 
+ID 18: Estado: q2 | Cinta:  B  X  X [a] a  Y  Y  b  b 
+ID 19: Estado: q2 | Cinta:  B  X [X] a  a  Y  Y  b  b 
+ID 20: Estado: q2 | Cinta:  B [X] X  a  a  Y  Y  b  b 
+ID 21: Estado: q2 | Cinta: [B] X  X  a  a  Y  Y  b  b 
+ID 22: Estado: q0 | Cinta:  B [X] X  a  a  Y  Y  b  b 
+ID 23: Estado: q0 | Cinta:  B  X [X] a  a  Y  Y  b  b 
+ID 24: Estado: q0 | Cinta:  B  X  X [a] a  Y  Y  b  b 
+ID 25: Estado: q1 | Cinta:  B  X  X  X [a] Y  Y  b  b 
+ID 26: Estado: q1 | Cinta:  B  X  X  X  a [Y] Y  b  b 
+ID 27: Estado: q1 | Cinta:  B  X  X  X  a  Y [Y] b  b 
+ID 28: Estado: q1 | Cinta:  B  X  X  X  a  Y  Y [b] b 
+ID 29: Estado: q2 | Cinta:  B  X  X  X  a  Y [Y] Y  b 
+ID 30: Estado: q2 | Cinta:  B  X  X  X  a [Y] Y  Y  b 
+ID 31: Estado: q2 | Cinta:  B  X  X  X [a] Y  Y  Y  b 
+ID 32: Estado: q2 | Cinta:  B  X  X [X] a  Y  Y  Y  b 
+ID 33: Estado: q2 | Cinta:  B  X [X] X  a  Y  Y  Y  b 
+ID 34: Estado: q2 | Cinta:  B [X] X  X  a  Y  Y  Y  b 
+ID 35: Estado: q2 | Cinta: [B] X  X  X  a  Y  Y  Y  b 
+ID 36: Estado: q0 | Cinta:  B [X] X  X  a  Y  Y  Y  b 
+ID 37: Estado: q0 | Cinta:  B  X [X] X  a  Y  Y  Y  b 
+ID 38: Estado: q0 | Cinta:  B  X  X [X] a  Y  Y  Y  b 
+ID 39: Estado: q0 | Cinta:  B  X  X  X [a] Y  Y  Y  b 
+ID 40: Estado: q1 | Cinta:  B  X  X  X  X [Y] Y  Y  b 
+ID 41: Estado: q1 | Cinta:  B  X  X  X  X  Y [Y] Y  b 
+ID 42: Estado: q1 | Cinta:  B  X  X  X  X  Y  Y [Y] b 
+ID 43: Estado: q1 | Cinta:  B  X  X  X  X  Y  Y  Y [b]
+ID 44: Estado: q2 | Cinta:  B  X  X  X  X  Y  Y [Y] Y 
+ID 45: Estado: q2 | Cinta:  B  X  X  X  X  Y [Y] Y  Y 
+ID 46: Estado: q2 | Cinta:  B  X  X  X  X [Y] Y  Y  Y 
+ID 47: Estado: q2 | Cinta:  B  X  X  X [X] Y  Y  Y  Y 
+ID 48: Estado: q2 | Cinta:  B  X  X [X] X  Y  Y  Y  Y 
+ID 49: Estado: q2 | Cinta:  B  X [X] X  X  Y  Y  Y  Y 
+ID 50: Estado: q2 | Cinta:  B [X] X  X  X  Y  Y  Y  Y 
+ID 51: Estado: q2 | Cinta: [B] X  X  X  X  Y  Y  Y  Y 
+ID 52: Estado: q0 | Cinta:  B [X] X  X  X  Y  Y  Y  Y 
+ID 53: Estado: q0 | Cinta:  B  X [X] X  X  Y  Y  Y  Y 
+ID 54: Estado: q0 | Cinta:  B  X  X [X] X  Y  Y  Y  Y 
+ID 55: Estado: q0 | Cinta:  B  X  X  X [X] Y  Y  Y  Y 
+ID 56: Estado: q0 | Cinta:  B  X  X  X  X [Y] Y  Y  Y 
+ID 57: Estado: q3 | Cinta:  B  X  X  X  X  Y [Y] Y  Y 
+ID 58: Estado: q3 | Cinta:  B  X  X  X  X  Y  Y [Y] Y 
+ID 59: Estado: q3 | Cinta:  B  X  X  X  X  Y  Y  Y [Y]
+ID 60: Estado: q3 | Cinta:  B  X  X  X  X  Y  Y  Y  Y 
+ID 61: Estado: q4 | Cinta:  B  X  X  X  X  Y  Y  Y  Y  B 
+Resultado: ACEPTADA | Estado final: q4 | Pasos: 61
+
+=== Entrada: 'aaaaabbbbb' ===
+ID 00: Estado: q0 | Cinta: [a] a  a  a  a  b  b  b  b  b 
+ID 01: Estado: q1 | Cinta:  X [a] a  a  a  b  b  b  b  b 
+ID 02: Estado: q1 | Cinta:  X  a [a] a  a  b  b  b  b  b 
+ID 03: Estado: q1 | Cinta:  X  a  a [a] a  b  b  b  b  b 
+ID 04: Estado: q1 | Cinta:  X  a  a  a [a] b  b  b  b  b 
+ID 05: Estado: q1 | Cinta:  X  a  a  a  a [b] b  b  b  b 
+ID 06: Estado: q2 | Cinta:  X  a  a  a [a] Y  b  b  b  b 
+ID 07: Estado: q2 | Cinta:  X  a  a [a] a  Y  b  b  b  b 
+ID 08: Estado: q2 | Cinta:  X  a [a] a  a  Y  b  b  b  b 
+ID 09: Estado: q2 | Cinta:  X [a] a  a  a  Y  b  b  b  b 
+ID 10: Estado: q2 | Cinta: [X] a  a  a  a  Y  b  b  b  b 
+ID 11: Estado: q2 | Cinta:  X  a  a  a  a  Y  b  b  b  b 
+ID 12: Estado: q0 | Cinta:  B [X] a  a  a  a  Y  b  b  b  b 
+ID 13: Estado: q0 | Cinta:  B  X [a] a  a  a  Y  b  b  b  b 
+ID 14: Estado: q1 | Cinta:  B  X  X [a] a  a  Y  b  b  b  b 
+ID 15: Estado: q1 | Cinta:  B  X  X  a [a] a  Y  b  b  b  b 
+ID 16: Estado: q1 | Cinta:  B  X  X  a  a [a] Y  b  b  b  b 
+ID 17: Estado: q1 | Cinta:  B  X  X  a  a  a [Y] b  b  b  b 
+ID 18: Estado: q1 | Cinta:  B  X  X  a  a  a  Y [b] b  b  b 
+ID 19: Estado: q2 | Cinta:  B  X  X  a  a  a [Y] Y  b  b  b 
+ID 20: Estado: q2 | Cinta:  B  X  X  a  a [a] Y  Y  b  b  b 
+ID 21: Estado: q2 | Cinta:  B  X  X  a [a] a  Y  Y  b  b  b 
+ID 22: Estado: q2 | Cinta:  B  X  X [a] a  a  Y  Y  b  b  b 
+ID 23: Estado: q2 | Cinta:  B  X [X] a  a  a  Y  Y  b  b  b 
+ID 24: Estado: q2 | Cinta:  B [X] X  a  a  a  Y  Y  b  b  b 
+ID 25: Estado: q2 | Cinta: [B] X  X  a  a  a  Y  Y  b  b  b 
+ID 26: Estado: q0 | Cinta:  B [X] X  a  a  a  Y  Y  b  b  b 
+ID 27: Estado: q0 | Cinta:  B  X [X] a  a  a  Y  Y  b  b  b 
+ID 28: Estado: q0 | Cinta:  B  X  X [a] a  a  Y  Y  b  b  b 
+ID 29: Estado: q1 | Cinta:  B  X  X  X [a] a  Y  Y  b  b  b 
+ID 30: Estado: q1 | Cinta:  B  X  X  X  a [a] Y  Y  b  b  b 
+ID 31: Estado: q1 | Cinta:  B  X  X  X  a  a [Y] Y  b  b  b 
+ID 32: Estado: q1 | Cinta:  B  X  X  X  a  a  Y [Y] b  b  b 
+ID 33: Estado: q1 | Cinta:  B  X  X  X  a  a  Y  Y [b] b  b 
+ID 34: Estado: q2 | Cinta:  B  X  X  X  a  a  Y [Y] Y  b  b 
+ID 35: Estado: q2 | Cinta:  B  X  X  X  a  a [Y] Y  Y  b  b 
+ID 36: Estado: q2 | Cinta:  B  X  X  X  a [a] Y  Y  Y  b  b 
+ID 37: Estado: q2 | Cinta:  B  X  X  X [a] a  Y  Y  Y  b  b 
+ID 38: Estado: q2 | Cinta:  B  X  X [X] a  a  Y  Y  Y  b  b 
+ID 39: Estado: q2 | Cinta:  B  X [X] X  a  a  Y  Y  Y  b  b 
+ID 40: Estado: q2 | Cinta:  B [X] X  X  a  a  Y  Y  Y  b  b 
+ID 41: Estado: q2 | Cinta: [B] X  X  X  a  a  Y  Y  Y  b  b 
+ID 42: Estado: q0 | Cinta:  B [X] X  X  a  a  Y  Y  Y  b  b 
+ID 43: Estado: q0 | Cinta:  B  X [X] X  a  a  Y  Y  Y  b  b 
+ID 44: Estado: q0 | Cinta:  B  X  X [X] a  a  Y  Y  Y  b  b 
+ID 45: Estado: q0 | Cinta:  B  X  X  X [a] a  Y  Y  Y  b  b 
+ID 46: Estado: q1 | Cinta:  B  X  X  X  X [a] Y  Y  Y  b  b 
+ID 47: Estado: q1 | Cinta:  B  X  X  X  X  a [Y] Y  Y  b  b 
+ID 48: Estado: q1 | Cinta:  B  X  X  X  X  a  Y [Y] Y  b  b 
+ID 49: Estado: q1 | Cinta:  B  X  X  X  X  a  Y  Y [Y] b  b 
+ID 50: Estado: q1 | Cinta:  B  X  X  X  X  a  Y  Y  Y [b] b 
+ID 51: Estado: q2 | Cinta:  B  X  X  X  X  a  Y  Y [Y] Y  b 
+ID 52: Estado: q2 | Cinta:  B  X  X  X  X  a  Y [Y] Y  Y  b 
+ID 53: Estado: q2 | Cinta:  B  X  X  X  X  a [Y] Y  Y  Y  b 
+ID 54: Estado: q2 | Cinta:  B  X  X  X  X [a] Y  Y  Y  Y  b 
+ID 55: Estado: q2 | Cinta:  B  X  X  X [X] a  Y  Y  Y  Y  b 
+ID 56: Estado: q2 | Cinta:  B  X  X [X] X  a  Y  Y  Y  Y  b 
+ID 57: Estado: q2 | Cinta:  B  X [X] X  X  a  Y  Y  Y  Y  b 
+ID 58: Estado: q2 | Cinta:  B [X] X  X  X  a  Y  Y  Y  Y  b 
+ID 59: Estado: q2 | Cinta: [B] X  X  X  X  a  Y  Y  Y  Y  b 
+ID 60: Estado: q0 | Cinta:  B [X] X  X  X  a  Y  Y  Y  Y  b 
+ID 61: Estado: q0 | Cinta:  B  X [X] X  X  a  Y  Y  Y  Y  b 
+ID 62: Estado: q0 | Cinta:  B  X  X [X] X  a  Y  Y  Y  Y  b 
+ID 63: Estado: q0 | Cinta:  B  X  X  X [X] a  Y  Y  Y  Y  b 
+ID 64: Estado: q0 | Cinta:  B  X  X  X  X [a] Y  Y  Y  Y  b 
+ID 65: Estado: q1 | Cinta:  B  X  X  X  X  X [Y] Y  Y  Y  b 
+ID 66: Estado: q1 | Cinta:  B  X  X  X  X  X  Y [Y] Y  Y  b 
+ID 67: Estado: q1 | Cinta:  B  X  X  X  X  X  Y  Y [Y] Y  b 
+ID 68: Estado: q1 | Cinta:  B  X  X  X  X  X  Y  Y  Y [Y] b 
+ID 69: Estado: q1 | Cinta:  B  X  X  X  X  X  Y  Y  Y  Y [b]
+ID 70: Estado: q2 | Cinta:  B  X  X  X  X  X  Y  Y  Y [Y] Y 
+ID 71: Estado: q2 | Cinta:  B  X  X  X  X  X  Y  Y [Y] Y  Y 
+ID 72: Estado: q2 | Cinta:  B  X  X  X  X  X  Y [Y] Y  Y  Y 
+ID 73: Estado: q2 | Cinta:  B  X  X  X  X  X [Y] Y  Y  Y  Y 
+ID 74: Estado: q2 | Cinta:  B  X  X  X  X [X] Y  Y  Y  Y  Y 
+ID 75: Estado: q2 | Cinta:  B  X  X  X [X] X  Y  Y  Y  Y  Y 
+ID 76: Estado: q2 | Cinta:  B  X  X [X] X  X  Y  Y  Y  Y  Y 
+ID 77: Estado: q2 | Cinta:  B  X [X] X  X  X  Y  Y  Y  Y  Y 
+ID 78: Estado: q2 | Cinta:  B [X] X  X  X  X  Y  Y  Y  Y  Y 
+ID 79: Estado: q2 | Cinta: [B] X  X  X  X  X  Y  Y  Y  Y  Y 
+ID 80: Estado: q0 | Cinta:  B [X] X  X  X  X  Y  Y  Y  Y  Y 
+ID 81: Estado: q0 | Cinta:  B  X [X] X  X  X  Y  Y  Y  Y  Y 
+ID 82: Estado: q0 | Cinta:  B  X  X [X] X  X  Y  Y  Y  Y  Y 
+ID 83: Estado: q0 | Cinta:  B  X  X  X [X] X  Y  Y  Y  Y  Y 
+ID 84: Estado: q0 | Cinta:  B  X  X  X  X [X] Y  Y  Y  Y  Y 
+ID 85: Estado: q0 | Cinta:  B  X  X  X  X  X [Y] Y  Y  Y  Y 
+ID 86: Estado: q3 | Cinta:  B  X  X  X  X  X  Y [Y] Y  Y  Y 
+ID 87: Estado: q3 | Cinta:  B  X  X  X  X  X  Y  Y [Y] Y  Y 
+ID 88: Estado: q3 | Cinta:  B  X  X  X  X  X  Y  Y  Y [Y] Y 
+ID 89: Estado: q3 | Cinta:  B  X  X  X  X  X  Y  Y  Y  Y [Y]
+ID 90: Estado: q3 | Cinta:  B  X  X  X  X  X  Y  Y  Y  Y  Y 
+ID 91: Estado: q4 | Cinta:  B  X  X  X  X  X  Y  Y  Y  Y  Y  B 
+Resultado: ACEPTADA | Estado final: q4 | Pasos: 91
+
+=== Entrada: 'aaaaaabbbbbb' ===
+ID 00: Estado: q0 | Cinta: [a] a  a  a  a  a  b  b  b  b  b  b 
+ID 01: Estado: q1 | Cinta:  X [a] a  a  a  a  b  b  b  b  b  b 
+ID 02: Estado: q1 | Cinta:  X  a [a] a  a  a  b  b  b  b  b  b 
+ID 03: Estado: q1 | Cinta:  X  a  a [a] a  a  b  b  b  b  b  b 
+ID 04: Estado: q1 | Cinta:  X  a  a  a [a] a  b  b  b  b  b  b 
+ID 05: Estado: q1 | Cinta:  X  a  a  a  a [a] b  b  b  b  b  b 
+ID 06: Estado: q1 | Cinta:  X  a  a  a  a  a [b] b  b  b  b  b 
+ID 07: Estado: q2 | Cinta:  X  a  a  a  a [a] Y  b  b  b  b  b 
+ID 08: Estado: q2 | Cinta:  X  a  a  a [a] a  Y  b  b  b  b  b 
+ID 09: Estado: q2 | Cinta:  X  a  a [a] a  a  Y  b  b  b  b  b 
+ID 10: Estado: q2 | Cinta:  X  a [a] a  a  a  Y  b  b  b  b  b 
+ID 11: Estado: q2 | Cinta:  X [a] a  a  a  a  Y  b  b  b  b  b 
+ID 12: Estado: q2 | Cinta: [X] a  a  a  a  a  Y  b  b  b  b  b 
+ID 13: Estado: q2 | Cinta:  X  a  a  a  a  a  Y  b  b  b  b  b 
+ID 14: Estado: q0 | Cinta:  B [X] a  a  a  a  a  Y  b  b  b  b  b 
+ID 15: Estado: q0 | Cinta:  B  X [a] a  a  a  a  Y  b  b  b  b  b 
+ID 16: Estado: q1 | Cinta:  B  X  X [a] a  a  a  Y  b  b  b  b  b 
+ID 17: Estado: q1 | Cinta:  B  X  X  a [a] a  a  Y  b  b  b  b  b 
+ID 18: Estado: q1 | Cinta:  B  X  X  a  a [a] a  Y  b  b  b  b  b 
+ID 19: Estado: q1 | Cinta:  B  X  X  a  a  a [a] Y  b  b  b  b  b 
+ID 20: Estado: q1 | Cinta:  B  X  X  a  a  a  a [Y] b  b  b  b  b 
+ID 21: Estado: q1 | Cinta:  B  X  X  a  a  a  a  Y [b] b  b  b  b 
+ID 22: Estado: q2 | Cinta:  B  X  X  a  a  a  a [Y] Y  b  b  b  b 
+ID 23: Estado: q2 | Cinta:  B  X  X  a  a  a [a] Y  Y  b  b  b  b 
+ID 24: Estado: q2 | Cinta:  B  X  X  a  a [a] a  Y  Y  b  b  b  b 
+ID 25: Estado: q2 | Cinta:  B  X  X  a [a] a  a  Y  Y  b  b  b  b 
+ID 26: Estado: q2 | Cinta:  B  X  X [a] a  a  a  Y  Y  b  b  b  b 
+ID 27: Estado: q2 | Cinta:  B  X [X] a  a  a  a  Y  Y  b  b  b  b 
+ID 28: Estado: q2 | Cinta:  B [X] X  a  a  a  a  Y  Y  b  b  b  b 
+ID 29: Estado: q2 | Cinta: [B] X  X  a  a  a  a  Y  Y  b  b  b  b 
+ID 30: Estado: q0 | Cinta:  B [X] X  a  a  a  a  Y  Y  b  b  b  b 
+ID 31: Estado: q0 | Cinta:  B  X [X] a  a  a  a  Y  Y  b  b  b  b 
+ID 32: Estado: q0 | Cinta:  B  X  X [a] a  a  a  Y  Y  b  b  b  b 
+ID 33: Estado: q1 | Cinta:  B  X  X  X [a] a  a  Y  Y  b  b  b  b 
+ID 34: Estado: q1 | Cinta:  B  X  X  X  a [a] a  Y  Y  b  b  b  b 
+ID 35: Estado: q1 | Cinta:  B  X  X  X  a  a [a] Y  Y  b  b  b  b 
+ID 36: Estado: q1 | Cinta:  B  X  X  X  a  a  a [Y] Y  b  b  b  b 
+ID 37: Estado: q1 | Cinta:  B  X  X  X  a  a  a  Y [Y] b  b  b  b 
+ID 38: Estado: q1 | Cinta:  B  X  X  X  a  a  a  Y  Y [b] b  b  b 
+ID 39: Estado: q2 | Cinta:  B  X  X  X  a  a  a  Y [Y] Y  b  b  b 
+ID 40: Estado: q2 | Cinta:  B  X  X  X  a  a  a [Y] Y  Y  b  b  b 
+ID 41: Estado: q2 | Cinta:  B  X  X  X  a  a [a] Y  Y  Y  b  b  b 
+ID 42: Estado: q2 | Cinta:  B  X  X  X  a [a] a  Y  Y  Y  b  b  b 
+ID 43: Estado: q2 | Cinta:  B  X  X  X [a] a  a  Y  Y  Y  b  b  b 
+ID 44: Estado: q2 | Cinta:  B  X  X [X] a  a  a  Y  Y  Y  b  b  b 
+ID 45: Estado: q2 | Cinta:  B  X [X] X  a  a  a  Y  Y  Y  b  b  b 
+ID 46: Estado: q2 | Cinta:  B [X] X  X  a  a  a  Y  Y  Y  b  b  b 
+ID 47: Estado: q2 | Cinta: [B] X  X  X  a  a  a  Y  Y  Y  b  b  b 
+ID 48: Estado: q0 | Cinta:  B [X] X  X  a  a  a  Y  Y  Y  b  b  b 
+ID 49: Estado: q0 | Cinta:  B  X [X] X  a  a  a  Y  Y  Y  b  b  b 
+ID 50: Estado: q0 | Cinta:  B  X  X [X] a  a  a  Y  Y  Y  b  b  b 
+ID 51: Estado: q0 | Cinta:  B  X  X  X [a] a  a  Y  Y  Y  b  b  b 
+ID 52: Estado: q1 | Cinta:  B  X  X  X  X [a] a  Y  Y  Y  b  b  b 
+ID 53: Estado: q1 | Cinta:  B  X  X  X  X  a [a] Y  Y  Y  b  b  b 
+ID 54: Estado: q1 | Cinta:  B  X  X  X  X  a  a [Y] Y  Y  b  b  b 
+ID 55: Estado: q1 | Cinta:  B  X  X  X  X  a  a  Y [Y] Y  b  b  b 
+ID 56: Estado: q1 | Cinta:  B  X  X  X  X  a  a  Y  Y [Y] b  b  b 
+ID 57: Estado: q1 | Cinta:  B  X  X  X  X  a  a  Y  Y  Y [b] b  b 
+ID 58: Estado: q2 | Cinta:  B  X  X  X  X  a  a  Y  Y [Y] Y  b  b 
+ID 59: Estado: q2 | Cinta:  B  X  X  X  X  a  a  Y [Y] Y  Y  b  b 
+ID 60: Estado: q2 | Cinta:  B  X  X  X  X  a  a [Y] Y  Y  Y  b  b 
+ID 61: Estado: q2 | Cinta:  B  X  X  X  X  a [a] Y  Y  Y  Y  b  b 
+ID 62: Estado: q2 | Cinta:  B  X  X  X  X [a] a  Y  Y  Y  Y  b  b 
+ID 63: Estado: q2 | Cinta:  B  X  X  X [X] a  a  Y  Y  Y  Y  b  b 
+ID 64: Estado: q2 | Cinta:  B  X  X [X] X  a  a  Y  Y  Y  Y  b  b 
+ID 65: Estado: q2 | Cinta:  B  X [X] X  X  a  a  Y  Y  Y  Y  b  b 
+ID 66: Estado: q2 | Cinta:  B [X] X  X  X  a  a  Y  Y  Y  Y  b  b 
+ID 67: Estado: q2 | Cinta: [B] X  X  X  X  a  a  Y  Y  Y  Y  b  b 
+ID 68: Estado: q0 | Cinta:  B [X] X  X  X  a  a  Y  Y  Y  Y  b  b 
+ID 69: Estado: q0 | Cinta:  B  X [X] X  X  a  a  Y  Y  Y  Y  b  b 
+ID 70: Estado: q0 | Cinta:  B  X  X [X] X  a  a  Y  Y  Y  Y  b  b 
+ID 71: Estado: q0 | Cinta:  B  X  X  X [X] a  a  Y  Y  Y  Y  b  b 
+ID 72: Estado: q0 | Cinta:  B  X  X  X  X [a] a  Y  Y  Y  Y  b  b 
+ID 73: Estado: q1 | Cinta:  B  X  X  X  X  X [a] Y  Y  Y  Y  b  b 
+ID 74: Estado: q1 | Cinta:  B  X  X  X  X  X  a [Y] Y  Y  Y  b  b 
+ID 75: Estado: q1 | Cinta:  B  X  X  X  X  X  a  Y [Y] Y  Y  b  b 
+ID 76: Estado: q1 | Cinta:  B  X  X  X  X  X  a  Y  Y [Y] Y  b  b 
+ID 77: Estado: q1 | Cinta:  B  X  X  X  X  X  a  Y  Y  Y [Y] b  b 
+ID 78: Estado: q1 | Cinta:  B  X  X  X  X  X  a  Y  Y  Y  Y [b] b 
+ID 79: Estado: q2 | Cinta:  B  X  X  X  X  X  a  Y  Y  Y [Y] Y  b 
+ID 80: Estado: q2 | Cinta:  B  X  X  X  X  X  a  Y  Y [Y] Y  Y  b 
+ID 81: Estado: q2 | Cinta:  B  X  X  X  X  X  a  Y [Y] Y  Y  Y  b 
+ID 82: Estado: q2 | Cinta:  B  X  X  X  X  X  a [Y] Y  Y  Y  Y  b 
+ID 83: Estado: q2 | Cinta:  B  X  X  X  X  X [a] Y  Y  Y  Y  Y  b 
+ID 84: Estado: q2 | Cinta:  B  X  X  X  X [X] a  Y  Y  Y  Y  Y  b 
+ID 85: Estado: q2 | Cinta:  B  X  X  X [X] X  a  Y  Y  Y  Y  Y  b 
+ID 86: Estado: q2 | Cinta:  B  X  X [X] X  X  a  Y  Y  Y  Y  Y  b 
+ID 87: Estado: q2 | Cinta:  B  X [X] X  X  X  a  Y  Y  Y  Y  Y  b 
+ID 88: Estado: q2 | Cinta:  B [X] X  X  X  X  a  Y  Y  Y  Y  Y  b 
+ID 89: Estado: q2 | Cinta: [B] X  X  X  X  X  a  Y  Y  Y  Y  Y  b 
+ID 90: Estado: q0 | Cinta:  B [X] X  X  X  X  a  Y  Y  Y  Y  Y  b 
+ID 91: Estado: q0 | Cinta:  B  X [X] X  X  X  a  Y  Y  Y  Y  Y  b 
+ID 92: Estado: q0 | Cinta:  B  X  X [X] X  X  a  Y  Y  Y  Y  Y  b 
+ID 93: Estado: q0 | Cinta:  B  X  X  X [X] X  a  Y  Y  Y  Y  Y  b 
+ID 94: Estado: q0 | Cinta:  B  X  X  X  X [X] a  Y  Y  Y  Y  Y  b 
+ID 95: Estado: q0 | Cinta:  B  X  X  X  X  X [a] Y  Y  Y  Y  Y  b 
+ID 96: Estado: q1 | Cinta:  B  X  X  X  X  X  X [Y] Y  Y  Y  Y  b 
+ID 97: Estado: q1 | Cinta:  B  X  X  X  X  X  X  Y [Y] Y  Y  Y  b 
+ID 98: Estado: q1 | Cinta:  B  X  X  X  X  X  X  Y  Y [Y] Y  Y  b 
+ID 99: Estado: q1 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y [Y] Y  b 
+ID 100: Estado: q1 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y  Y [Y] b 
+ID 101: Estado: q1 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y  Y  Y [b]
+ID 102: Estado: q2 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y  Y [Y] Y 
+ID 103: Estado: q2 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y [Y] Y  Y 
+ID 104: Estado: q2 | Cinta:  B  X  X  X  X  X  X  Y  Y [Y] Y  Y  Y 
+ID 105: Estado: q2 | Cinta:  B  X  X  X  X  X  X  Y [Y] Y  Y  Y  Y 
+ID 106: Estado: q2 | Cinta:  B  X  X  X  X  X  X [Y] Y  Y  Y  Y  Y 
+ID 107: Estado: q2 | Cinta:  B  X  X  X  X  X [X] Y  Y  Y  Y  Y  Y 
+ID 108: Estado: q2 | Cinta:  B  X  X  X  X [X] X  Y  Y  Y  Y  Y  Y 
+ID 109: Estado: q2 | Cinta:  B  X  X  X [X] X  X  Y  Y  Y  Y  Y  Y 
+ID 110: Estado: q2 | Cinta:  B  X  X [X] X  X  X  Y  Y  Y  Y  Y  Y 
+ID 111: Estado: q2 | Cinta:  B  X [X] X  X  X  X  Y  Y  Y  Y  Y  Y 
+ID 112: Estado: q2 | Cinta:  B [X] X  X  X  X  X  Y  Y  Y  Y  Y  Y 
+ID 113: Estado: q2 | Cinta: [B] X  X  X  X  X  X  Y  Y  Y  Y  Y  Y 
+ID 114: Estado: q0 | Cinta:  B [X] X  X  X  X  X  Y  Y  Y  Y  Y  Y 
+ID 115: Estado: q0 | Cinta:  B  X [X] X  X  X  X  Y  Y  Y  Y  Y  Y 
+ID 116: Estado: q0 | Cinta:  B  X  X [X] X  X  X  Y  Y  Y  Y  Y  Y 
+ID 117: Estado: q0 | Cinta:  B  X  X  X [X] X  X  Y  Y  Y  Y  Y  Y 
+ID 118: Estado: q0 | Cinta:  B  X  X  X  X [X] X  Y  Y  Y  Y  Y  Y 
+ID 119: Estado: q0 | Cinta:  B  X  X  X  X  X [X] Y  Y  Y  Y  Y  Y 
+ID 120: Estado: q0 | Cinta:  B  X  X  X  X  X  X [Y] Y  Y  Y  Y  Y 
+ID 121: Estado: q3 | Cinta:  B  X  X  X  X  X  X  Y [Y] Y  Y  Y  Y 
+ID 122: Estado: q3 | Cinta:  B  X  X  X  X  X  X  Y  Y [Y] Y  Y  Y 
+ID 123: Estado: q3 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y [Y] Y  Y 
+ID 124: Estado: q3 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y  Y [Y] Y 
+ID 125: Estado: q3 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y  Y  Y [Y]
+ID 126: Estado: q3 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y  Y  Y  Y 
+ID 127: Estado: q4 | Cinta:  B  X  X  X  X  X  X  Y  Y  Y  Y  Y  Y  B 
+Resultado: ACEPTADA | Estado final: q4 | Pasos: 127
+
+=== Entrada: 'aaabb' ===
+ID 00: Estado: q0 | Cinta: [a] a  a  b  b 
+ID 01: Estado: q1 | Cinta:  X [a] a  b  b 
+ID 02: Estado: q1 | Cinta:  X  a [a] b  b 
+ID 03: Estado: q1 | Cinta:  X  a  a [b] b 
+ID 04: Estado: q2 | Cinta:  X  a [a] Y  b 
+ID 05: Estado: q2 | Cinta:  X [a] a  Y  b 
+ID 06: Estado: q2 | Cinta: [X] a  a  Y  b 
+ID 07: Estado: q2 | Cinta:  X  a  a  Y  b 
+ID 08: Estado: q0 | Cinta:  B [X] a  a  Y  b 
+ID 09: Estado: q0 | Cinta:  B  X [a] a  Y  b 
+ID 10: Estado: q1 | Cinta:  B  X  X [a] Y  b 
+ID 11: Estado: q1 | Cinta:  B  X  X  a [Y] b 
+ID 12: Estado: q1 | Cinta:  B  X  X  a  Y [b]
+ID 13: Estado: q2 | Cinta:  B  X  X  a [Y] Y 
+ID 14: Estado: q2 | Cinta:  B  X  X [a] Y  Y 
+ID 15: Estado: q2 | Cinta:  B  X [X] a  Y  Y 
+ID 16: Estado: q2 | Cinta:  B [X] X  a  Y  Y 
+ID 17: Estado: q2 | Cinta: [B] X  X  a  Y  Y 
+ID 18: Estado: q0 | Cinta:  B [X] X  a  Y  Y 
+ID 19: Estado: q0 | Cinta:  B  X [X] a  Y  Y 
+ID 20: Estado: q0 | Cinta:  B  X  X [a] Y  Y 
+ID 21: Estado: q1 | Cinta:  B  X  X  X [Y] Y 
+ID 22: Estado: q1 | Cinta:  B  X  X  X  Y [Y]
+ID 23: Estado: q1 | Cinta:  B  X  X  X  Y  Y 
+Resultado: RECHAZADA | Estado final: q1 | Pasos: 23
+
+=== Entrada: 'aaabbbbb' ===
+ID 00: Estado: q0 | Cinta: [a] a  a  b  b  b  b  b 
+ID 01: Estado: q1 | Cinta:  X [a] a  b  b  b  b  b 
+ID 02: Estado: q1 | Cinta:  X  a [a] b  b  b  b  b 
+ID 03: Estado: q1 | Cinta:  X  a  a [b] b  b  b  b 
+ID 04: Estado: q2 | Cinta:  X  a [a] Y  b  b  b  b 
+ID 05: Estado: q2 | Cinta:  X [a] a  Y  b  b  b  b 
+ID 06: Estado: q2 | Cinta: [X] a  a  Y  b  b  b  b 
+ID 07: Estado: q2 | Cinta:  X  a  a  Y  b  b  b  b 
+ID 08: Estado: q0 | Cinta:  B [X] a  a  Y  b  b  b  b 
+ID 09: Estado: q0 | Cinta:  B  X [a] a  Y  b  b  b  b 
+ID 10: Estado: q1 | Cinta:  B  X  X [a] Y  b  b  b  b 
+ID 11: Estado: q1 | Cinta:  B  X  X  a [Y] b  b  b  b 
+ID 12: Estado: q1 | Cinta:  B  X  X  a  Y [b] b  b  b 
+ID 13: Estado: q2 | Cinta:  B  X  X  a [Y] Y  b  b  b 
+ID 14: Estado: q2 | Cinta:  B  X  X [a] Y  Y  b  b  b 
+ID 15: Estado: q2 | Cinta:  B  X [X] a  Y  Y  b  b  b 
+ID 16: Estado: q2 | Cinta:  B [X] X  a  Y  Y  b  b  b 
+ID 17: Estado: q2 | Cinta: [B] X  X  a  Y  Y  b  b  b 
+ID 18: Estado: q0 | Cinta:  B [X] X  a  Y  Y  b  b  b 
+ID 19: Estado: q0 | Cinta:  B  X [X] a  Y  Y  b  b  b 
+ID 20: Estado: q0 | Cinta:  B  X  X [a] Y  Y  b  b  b 
+ID 21: Estado: q1 | Cinta:  B  X  X  X [Y] Y  b  b  b 
+ID 22: Estado: q1 | Cinta:  B  X  X  X  Y [Y] b  b  b 
+ID 23: Estado: q1 | Cinta:  B  X  X  X  Y  Y [b] b  b 
+ID 24: Estado: q2 | Cinta:  B  X  X  X  Y [Y] Y  b  b 
+ID 25: Estado: q2 | Cinta:  B  X  X  X [Y] Y  Y  b  b 
+ID 26: Estado: q2 | Cinta:  B  X  X [X] Y  Y  Y  b  b 
+ID 27: Estado: q2 | Cinta:  B  X [X] X  Y  Y  Y  b  b 
+ID 28: Estado: q2 | Cinta:  B [X] X  X  Y  Y  Y  b  b 
+ID 29: Estado: q2 | Cinta: [B] X  X  X  Y  Y  Y  b  b 
+ID 30: Estado: q0 | Cinta:  B [X] X  X  Y  Y  Y  b  b 
+ID 31: Estado: q0 | Cinta:  B  X [X] X  Y  Y  Y  b  b 
+ID 32: Estado: q0 | Cinta:  B  X  X [X] Y  Y  Y  b  b 
+ID 33: Estado: q0 | Cinta:  B  X  X  X [Y] Y  Y  b  b 
+ID 34: Estado: q3 | Cinta:  B  X  X  X  Y [Y] Y  b  b 
+ID 35: Estado: q3 | Cinta:  B  X  X  X  Y  Y [Y] b  b 
+ID 36: Estado: q3 | Cinta:  B  X  X  X  Y  Y  Y [b] b 
+Resultado: RECHAZADA | Estado final: q3 | Pasos: 36
+
+=== Entrada: 'aaaaabbb' ===
+ID 00: Estado: q0 | Cinta: [a] a  a  a  a  b  b  b 
+ID 01: Estado: q1 | Cinta:  X [a] a  a  a  b  b  b 
+ID 02: Estado: q1 | Cinta:  X  a [a] a  a  b  b  b 
+ID 03: Estado: q1 | Cinta:  X  a  a [a] a  b  b  b 
+ID 04: Estado: q1 | Cinta:  X  a  a  a [a] b  b  b 
+ID 05: Estado: q1 | Cinta:  X  a  a  a  a [b] b  b 
+ID 06: Estado: q2 | Cinta:  X  a  a  a [a] Y  b  b 
+ID 07: Estado: q2 | Cinta:  X  a  a [a] a  Y  b  b 
+ID 08: Estado: q2 | Cinta:  X  a [a] a  a  Y  b  b 
+ID 09: Estado: q2 | Cinta:  X [a] a  a  a  Y  b  b 
+ID 10: Estado: q2 | Cinta: [X] a  a  a  a  Y  b  b 
+ID 11: Estado: q2 | Cinta:  X  a  a  a  a  Y  b  b 
+ID 12: Estado: q0 | Cinta:  B [X] a  a  a  a  Y  b  b 
+ID 13: Estado: q0 | Cinta:  B  X [a] a  a  a  Y  b  b 
+ID 14: Estado: q1 | Cinta:  B  X  X [a] a  a  Y  b  b 
+ID 15: Estado: q1 | Cinta:  B  X  X  a [a] a  Y  b  b 
+ID 16: Estado: q1 | Cinta:  B  X  X  a  a [a] Y  b  b 
+ID 17: Estado: q1 | Cinta:  B  X  X  a  a  a [Y] b  b 
+ID 18: Estado: q1 | Cinta:  B  X  X  a  a  a  Y [b] b 
+ID 19: Estado: q2 | Cinta:  B  X  X  a  a  a [Y] Y  b 
+ID 20: Estado: q2 | Cinta:  B  X  X  a  a [a] Y  Y  b 
+ID 21: Estado: q2 | Cinta:  B  X  X  a [a] a  Y  Y  b 
+ID 22: Estado: q2 | Cinta:  B  X  X [a] a  a  Y  Y  b 
+ID 23: Estado: q2 | Cinta:  B  X [X] a  a  a  Y  Y  b 
+ID 24: Estado: q2 | Cinta:  B [X] X  a  a  a  Y  Y  b 
+ID 25: Estado: q2 | Cinta: [B] X  X  a  a  a  Y  Y  b 
+ID 26: Estado: q0 | Cinta:  B [X] X  a  a  a  Y  Y  b 
+ID 27: Estado: q0 | Cinta:  B  X [X] a  a  a  Y  Y  b 
+ID 28: Estado: q0 | Cinta:  B  X  X [a] a  a  Y  Y  b 
+ID 29: Estado: q1 | Cinta:  B  X  X  X [a] a  Y  Y  b 
+ID 30: Estado: q1 | Cinta:  B  X  X  X  a [a] Y  Y  b 
+ID 31: Estado: q1 | Cinta:  B  X  X  X  a  a [Y] Y  b 
+ID 32: Estado: q1 | Cinta:  B  X  X  X  a  a  Y [Y] b 
+ID 33: Estado: q1 | Cinta:  B  X  X  X  a  a  Y  Y [b]
+ID 34: Estado: q2 | Cinta:  B  X  X  X  a  a  Y [Y] Y 
+ID 35: Estado: q2 | Cinta:  B  X  X  X  a  a [Y] Y  Y 
+ID 36: Estado: q2 | Cinta:  B  X  X  X  a [a] Y  Y  Y 
+ID 37: Estado: q2 | Cinta:  B  X  X  X [a] a  Y  Y  Y 
+ID 38: Estado: q2 | Cinta:  B  X  X [X] a  a  Y  Y  Y 
+ID 39: Estado: q2 | Cinta:  B  X [X] X  a  a  Y  Y  Y 
+ID 40: Estado: q2 | Cinta:  B [X] X  X  a  a  Y  Y  Y 
+ID 41: Estado: q2 | Cinta: [B] X  X  X  a  a  Y  Y  Y 
+ID 42: Estado: q0 | Cinta:  B [X] X  X  a  a  Y  Y  Y 
+ID 43: Estado: q0 | Cinta:  B  X [X] X  a  a  Y  Y  Y 
+ID 44: Estado: q0 | Cinta:  B  X  X [X] a  a  Y  Y  Y 
+ID 45: Estado: q0 | Cinta:  B  X  X  X [a] a  Y  Y  Y 
+ID 46: Estado: q1 | Cinta:  B  X  X  X  X [a] Y  Y  Y 
+ID 47: Estado: q1 | Cinta:  B  X  X  X  X  a [Y] Y  Y 
+ID 48: Estado: q1 | Cinta:  B  X  X  X  X  a  Y [Y] Y 
+ID 49: Estado: q1 | Cinta:  B  X  X  X  X  a  Y  Y [Y]
+ID 50: Estado: q1 | Cinta:  B  X  X  X  X  a  Y  Y  Y 
+Resultado: RECHAZADA | Estado final: q1 | Pasos: 50
+
+=== Entrada: 'ababab' ===
+ID 00: Estado: q0 | Cinta: [a] b  a  b  a  b 
+ID 01: Estado: q1 | Cinta:  X [b] a  b  a  b 
+ID 02: Estado: q2 | Cinta: [X] Y  a  b  a  b 
+ID 03: Estado: q2 | Cinta:  X  Y  a  b  a  b 
+ID 04: Estado: q0 | Cinta:  B [X] Y  a  b  a  b 
+ID 05: Estado: q0 | Cinta:  B  X [Y] a  b  a  b 
+ID 06: Estado: q3 | Cinta:  B  X  Y [a] b  a  b 
+Resultado: RECHAZADA | Estado final: q3 | Pasos: 6

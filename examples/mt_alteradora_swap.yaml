@@ -1,0 +1,81 @@
+# Máquina de Turing Alteradora
+# Función: Intercambiar 'a's por 'b's y 'b's por 'a's
+#
+# Esta MT toma una cadena como "aabba" y la transforma en "bbaab"
+# es decir, swap de 'a' <-> 'b'
+#
+# Funcionamiento:
+# 1. Lee cada símbolo de izquierda a derecha
+# 2. Si lee 'a', la cambia por 'b'
+# 3. Si lee 'b', la cambia por 'a'
+# 4. Continúa hasta encontrar blanco
+# 5. Acepta en estado final
+#
+# Estados:
+# - q0: Estado inicial, procesa símbolos
+# - q1: Mover al inicio después de completar
+# - qf: Estado de aceptación
+
+mt:
+  states: [q0, q1, qf]
+  
+  input_alphabet: [a, b]
+  
+  tape_alphabet: [a, b, B]
+  
+  initial_state: q0
+  
+  accept_states: [qf]
+  
+  transitions:
+    # Estado q0: Intercambiar símbolos
+    # a -> b
+    - state: q0
+      read: a
+      write: b
+      move: R
+      next: q0
+    
+    # b -> a
+    - state: q0
+      read: b
+      write: a
+      move: R
+      next: q0
+    
+    # Al llegar al blanco, hemos terminado
+    # Mover a la izquierda para regresar al inicio
+    - state: q0
+      read: B
+      write: B
+      move: L
+      next: q1
+    
+    # Estado q1: Regresar al inicio
+    - state: q1
+      read: a
+      write: a
+      move: L
+      next: q1
+    
+    - state: q1
+      read: b
+      write: b
+      move: L
+      next: q1
+    
+    # Al llegar al blanco del inicio, aceptar
+    - state: q1
+      read: B
+      write: B
+      move: R
+      next: qf
+    
+    # Estado qf: Aceptación (sin transiciones)
+  
+  # Cadenas de entrada a simular (longitud ≥ 5)
+  inputs:
+    - "aabba"      # Esperado: bbaab
+    - "bbbbb"      # Esperado: aaaaa
+    - "aaabbb"     # Esperado: bbbaaa
+    - "ababab"     # Esperado: bababa

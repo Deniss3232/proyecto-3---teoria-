@@ -1,0 +1,125 @@
+# Máquina de Turing Reconocedora
+# Lenguaje: L = {a^n b^n | n ≥ 1}
+# 
+# Esta MT reconoce cadenas donde el número de 'a's es igual al número de 'b's,
+# todas las 'a's aparecen antes que las 'b's.
+#
+# Funcionamiento:
+# 1. Marca la primera 'a' con 'X'
+# 2. Busca la primera 'b' y la marca con 'Y'
+# 3. Regresa al inicio
+# 4. Repite hasta que todas las letras estén marcadas
+# 5. Acepta si todas las parejas coinciden
+#
+# Estados:
+# - q0: Estado inicial, busca 'a' para marcar
+# - q1: Encontró 'a', busca 'b' correspondiente
+# - q2: Encontró 'b', regresa al inicio
+# - q3: Verifica que solo queden marcas
+# - q4: Estado de aceptación
+
+mt:
+  states: [q0, q1, q2, q3, q4]
+  
+  input_alphabet: [a, b]
+  
+  tape_alphabet: [a, b, B, X, Y]
+  
+  initial_state: q0
+  
+  accept_states: [q4]
+  
+  transitions:
+    # Desde q0: buscar primera 'a' sin marcar
+    - state: q0
+      read: a
+      write: X
+      move: R
+      next: q1
+    
+    # Saltar 'X' ya marcadas
+    - state: q0
+      read: X
+      write: X
+      move: R
+      next: q0
+    
+    # Si encontramos 'Y' al inicio, verificar que todo esté marcado
+    - state: q0
+      read: Y
+      write: Y
+      move: R
+      next: q3
+    
+    # Desde q1: buscar primera 'b' sin marcar
+    - state: q1
+      read: a
+      write: a
+      move: R
+      next: q1
+    
+    - state: q1
+      read: Y
+      write: Y
+      move: R
+      next: q1
+    
+    - state: q1
+      read: b
+      write: Y
+      move: L
+      next: q2
+    
+    # Desde q2: regresar al inicio
+    - state: q2
+      read: a
+      write: a
+      move: L
+      next: q2
+    
+    - state: q2
+      read: Y
+      write: Y
+      move: L
+      next: q2
+    
+    - state: q2
+      read: X
+      write: X
+      move: L
+      next: q2
+    
+    - state: q2
+      read: B
+      write: B
+      move: R
+      next: q0
+    
+    # Desde q3: verificar que solo haya Y's y blancos
+    - state: q3
+      read: Y
+      write: Y
+      move: R
+      next: q3
+    
+    - state: q3
+      read: B
+      write: B
+      move: R
+      next: q4
+    
+    # q4 es estado de aceptación (no necesita transiciones)
+  
+  # Cadenas de entrada a simular
+  inputs:
+    # Cadenas ACEPTADAS (longitud ≥ 5)
+    - "aaabbb"     # Aceptada: 3 a's, 3 b's
+    - "aaaabbbb"   # Aceptada: 4 a's, 4 b's
+    - "aaaaabbbbb" # Aceptada: 5 a's, 5 b's
+    - "aaaaaabbbbbb" # Aceptada: 6 a's, 6 b's
+    
+    # Cadenas RECHAZADAS (longitud ≥ 5)
+    - "aaabb"      # Rechazada: desbalanceada (menos b's)
+    - "aaabbbbb"   # Rechazada: más b's que a's
+    - "aaaaabbb"   # Rechazada: más a's que b's
+    - "ababab"     # Rechazada: alternadas
